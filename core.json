@@ -1,0 +1,8 @@
+{"source_filename": "./core.wast",
+ "commands": [
+  {"type": "module", "line": 1, "filename": "core.0.wasm"}, 
+  {"type": "assert_return", "line": 326, "action": {"type": "invoke", "field": "t0a_find_needle_buf_empty", "args": []}, "expected": [{"type": "i32", "value": "0"}]}, 
+  {"type": "assert_return", "line": 327, "action": {"type": "invoke", "field": "t0b_find_needle_buf_single", "args": []}, "expected": [{"type": "i32", "value": "0"}]}, 
+  {"type": "assert_return", "line": 328, "action": {"type": "invoke", "field": "t0c_find_needle_buf_multi", "args": []}, "expected": [{"type": "i32", "value": "0"}]}, 
+  {"type": "assert_return", "line": 330, "action": {"type": "invoke", "field": "t10_find_needle_page_single", "args": []}, "expected": [{"type": "i32", "value": "0"}]}, 
+  {"type": "assert_return", "line": 331, "action": {"type": "invoke", "field": "t11_find_needle_page_single_vec", "args": []}, "expected": [{"type": "i32", "value": "0"}]}]}
